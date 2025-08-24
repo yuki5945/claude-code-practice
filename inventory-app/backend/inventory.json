@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "シャンプー(未開封)",
+    "location": "洗面場(右の扉)",
+    "current_quantity": 0,
+    "min_quantity": 1
+  },
+  {
+    "id": 2,
+    "name": "ボディソープ(未開封)",
+    "location": "洗面場(右の扉)",
+    "current_quantity": 1,
+    "min_quantity": 1
+  },
+  {
+    "id": 3,
+    "name": "トイレットペーパー",
+    "location": "トイレ",
+    "current_quantity": 8,
+    "min_quantity": 4
+  },
+  {
+    "id": 4,
+    "name": "サニーナ(未開封)",
+    "location": "トイレ",
+    "current_quantity": 1,
+    "min_quantity": 1
+  },
+  {
+    "id": 5,
+    "name": "消臭スプレー",
+    "location": "玄関",
+    "current_quantity": 1,
+    "min_quantity": 1
+  },
+  {
+    "id": 6,
+    "name": "シャツ",
+    "location": "自分の部屋",
+    "current_quantity": 5,
+    "min_quantity": 4
+  },
+  {
+    "id": 7,
+    "name": "かつおぶし",
+    "location": "キッチン",
+    "current_quantity": 5,
+    "min_quantity": 3
+  }
+]
